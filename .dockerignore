@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.git/
+.venv/
+venv/
+env/
+test.py
+docker-compose.yaml
+readme.md
+documentations/
+Dockerfile
+.dockerignore
+.env

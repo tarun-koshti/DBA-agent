@@ -1,0 +1,26 @@
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-openai
+psycopg2-binary
+mysql-connector-python
+pymysql
+sqlalchemy
+python-dotenv
+langgraph-checkpoint-mongodb
+cryptography
+resend
+
+# Auth system dependencies
+fastapi
+uvicorn[standard]
+passlib[bcrypt]
+bcrypt==4.0.1
+pyjwt
+python-multipart
+pydantic[email]
+
+# Dev/test dependencies
+httpx
+hypothesis
